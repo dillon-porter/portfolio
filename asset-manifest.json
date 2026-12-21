@@ -1,32 +1,29 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.2399c4a9.css",
-    "main.js": "/portfolio/static/js/main.68af36b9.js",
+    "main.css": "/portfolio/static/css/main.2d012ceb.css",
+    "main.js": "/portfolio/static/js/main.952cf8b5.js",
+    "static/media/Condo_blinds.png": "/portfolio/static/media/Condo_blinds.078efda144cefb55f918.png",
     "static/media/Boat-tour.png": "/portfolio/static/media/Boat-tour.dc71b6c27869c1db28d2.png",
     "static/media/base-apparel-landing.png": "/portfolio/static/media/base-apparel-landing.e20a44136d32e589d64a.png",
+    "static/media/michael-hall-website.png": "/portfolio/static/media/michael-hall-website.c4ab7e91ca120ab88b0d.png",
     "static/media/Genealogy.png": "/portfolio/static/media/Genealogy.9686e83992b43d8ceac5.png",
     "static/media/growing2.png": "/portfolio/static/media/growing2.e7e181364f31052c2a7d.png",
     "static/media/voltage_powersports.png": "/portfolio/static/media/voltage_powersports.9e1eeacf82d2deaa505f.png",
     "static/media/Staci-bakes.png": "/portfolio/static/media/Staci-bakes.58ce75f536ae27840018.png",
-    "static/media/webdesign.jpg": "/portfolio/static/media/webdesign.31ffeb0d1d9cdc5cc51b.jpg",
     "static/media/blogr.png": "/portfolio/static/media/blogr.5bba5861b7013cb432a2.png",
-    "static/media/Web_Design_Services_2026.pdf": "/portfolio/static/media/Web_Design_Services_2026.73a96e2523cb7debe94f.pdf",
     "static/media/website.png": "/portfolio/static/media/website.1ee5a2178d71d682be81.png",
-    "static/media/WordPress.png": "/portfolio/static/media/WordPress.8b2c551d15ad50445904.png",
-    "static/media/logo.png": "/portfolio/static/media/logo.3e587a80276f51c267fb.png",
-    "static/media/e-commerce.png": "/portfolio/static/media/e-commerce.6539f32cf9e1b2d24d04.png",
-    "static/media/SearchEngineOptimization.jpg": "/portfolio/static/media/SearchEngineOptimization.2dd79a3d16abcf824833.jpg",
-    "static/media/react.png": "/portfolio/static/media/react.0cf951a69d8e58f83f9d.png",
+    "static/media/securepress.png": "/portfolio/static/media/securepress.0ab6e0c172a947f0eb65.png",
     "static/media/react-advice-app.png": "/portfolio/static/media/react-advice-app.1440689eda9723a87b5a.png",
-    "static/media/html.png": "/portfolio/static/media/html.2ba4fabc69a89a8f71e6.png",
-    "static/media/css.png": "/portfolio/static/media/css.69a82c2d9e45c933a9cb.png",
-    "static/media/javascript.png": "/portfolio/static/media/javascript.1ccd6ef9bb1f9c84ef00.png",
-    "index.html": "/portfolio/index.html",
-    "main.2399c4a9.css.map": "/portfolio/static/css/main.2399c4a9.css.map",
-    "main.68af36b9.js.map": "/portfolio/static/js/main.68af36b9.js.map"
+    "static/media/manrope-latin-wght-normal.woff2": "/portfolio/static/media/manrope-latin-wght-normal.9e8f72c9682ac1fefe0a.woff2",
+    "static/media/manrope-latin-ext-wght-normal.woff2": "/portfolio/static/media/manrope-latin-ext-wght-normal.a5db9cce49e1d6684fed.woff2",
+    "static/media/manrope-cyrillic-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-wght-normal.fff9cd4f453e00c8b7a0.woff2",
+    "static/media/manrope-greek-wght-normal.woff2": "/portfolio/static/media/manrope-greek-wght-normal.8000b88d01d01c5d0993.woff2",
+    "static/media/manrope-vietnamese-wght-normal.woff2": "/portfolio/static/media/manrope-vietnamese-wght-normal.9c654143cda6ea74f326.woff2",
+    "static/media/manrope-cyrillic-ext-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-ext-wght-normal.591f40056ef048df521a.woff2",
+    "index.html": "/portfolio/index.html"
   },
   "entrypoints": [
-    "static/css/main.2399c4a9.css",
-    "static/js/main.68af36b9.js"
+    "static/css/main.2d012ceb.css",
+    "static/js/main.952cf8b5.js"
   ]
 }
