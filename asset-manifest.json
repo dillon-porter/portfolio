@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.2d012ceb.css",
-    "main.js": "/portfolio/static/js/main.952cf8b5.js",
+    "main.css": "/portfolio/static/css/main.f411b79b.css",
+    "main.js": "/portfolio/static/js/main.c4f1a885.js",
     "static/media/Condo_blinds.png": "/portfolio/static/media/Condo_blinds.078efda144cefb55f918.png",
     "static/media/Boat-tour.png": "/portfolio/static/media/Boat-tour.dc71b6c27869c1db28d2.png",
     "static/media/base-apparel-landing.png": "/portfolio/static/media/base-apparel-landing.e20a44136d32e589d64a.png",
@@ -19,11 +19,11 @@
     "static/media/manrope-cyrillic-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-wght-normal.fff9cd4f453e00c8b7a0.woff2",
     "static/media/manrope-greek-wght-normal.woff2": "/portfolio/static/media/manrope-greek-wght-normal.8000b88d01d01c5d0993.woff2",
     "static/media/manrope-vietnamese-wght-normal.woff2": "/portfolio/static/media/manrope-vietnamese-wght-normal.9c654143cda6ea74f326.woff2",
-    "static/media/manrope-cyrillic-ext-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-ext-wght-normal.591f40056ef048df521a.woff2",
-    "index.html": "/portfolio/index.html"
+    "index.html": "/portfolio/index.html",
+    "static/media/manrope-cyrillic-ext-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-ext-wght-normal.591f40056ef048df521a.woff2"
   },
   "entrypoints": [
-    "static/css/main.2d012ceb.css",
-    "static/js/main.952cf8b5.js"
+    "static/css/main.f411b79b.css",
+    "static/js/main.c4f1a885.js"
   ]
 }
