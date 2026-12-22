@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.f411b79b.css",
-    "main.js": "/portfolio/static/js/main.c4f1a885.js",
+    "main.js": "/portfolio/static/js/main.ccbb6758.js",
     "static/media/Condo_blinds.png": "/portfolio/static/media/Condo_blinds.078efda144cefb55f918.png",
     "static/media/Boat-tour.png": "/portfolio/static/media/Boat-tour.dc71b6c27869c1db28d2.png",
     "static/media/base-apparel-landing.png": "/portfolio/static/media/base-apparel-landing.e20a44136d32e589d64a.png",
@@ -24,6 +24,6 @@
   },
   "entrypoints": [
     "static/css/main.f411b79b.css",
-    "static/js/main.c4f1a885.js"
+    "static/js/main.ccbb6758.js"
   ]
 }
