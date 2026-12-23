@@ -1,19 +1,16 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.f411b79b.css",
-    "main.js": "/portfolio/static/js/main.ccbb6758.js",
+    "main.css": "/portfolio/static/css/main.64ca3b2a.css",
+    "main.js": "/portfolio/static/js/main.2af5d5d7.js",
     "static/media/Condo_blinds.png": "/portfolio/static/media/Condo_blinds.078efda144cefb55f918.png",
     "static/media/Boat-tour.png": "/portfolio/static/media/Boat-tour.dc71b6c27869c1db28d2.png",
-    "static/media/base-apparel-landing.png": "/portfolio/static/media/base-apparel-landing.e20a44136d32e589d64a.png",
     "static/media/michael-hall-website.png": "/portfolio/static/media/michael-hall-website.c4ab7e91ca120ab88b0d.png",
     "static/media/Genealogy.png": "/portfolio/static/media/Genealogy.9686e83992b43d8ceac5.png",
     "static/media/growing2.png": "/portfolio/static/media/growing2.e7e181364f31052c2a7d.png",
     "static/media/voltage_powersports.png": "/portfolio/static/media/voltage_powersports.9e1eeacf82d2deaa505f.png",
     "static/media/Staci-bakes.png": "/portfolio/static/media/Staci-bakes.58ce75f536ae27840018.png",
-    "static/media/blogr.png": "/portfolio/static/media/blogr.5bba5861b7013cb432a2.png",
     "static/media/website.png": "/portfolio/static/media/website.1ee5a2178d71d682be81.png",
     "static/media/securepress.png": "/portfolio/static/media/securepress.0ab6e0c172a947f0eb65.png",
-    "static/media/react-advice-app.png": "/portfolio/static/media/react-advice-app.1440689eda9723a87b5a.png",
     "static/media/manrope-latin-wght-normal.woff2": "/portfolio/static/media/manrope-latin-wght-normal.9e8f72c9682ac1fefe0a.woff2",
     "static/media/manrope-latin-ext-wght-normal.woff2": "/portfolio/static/media/manrope-latin-ext-wght-normal.a5db9cce49e1d6684fed.woff2",
     "static/media/manrope-cyrillic-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-wght-normal.fff9cd4f453e00c8b7a0.woff2",
@@ -23,7 +20,7 @@
     "static/media/manrope-cyrillic-ext-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-ext-wght-normal.591f40056ef048df521a.woff2"
   },
   "entrypoints": [
-    "static/css/main.f411b79b.css",
-    "static/js/main.ccbb6758.js"
+    "static/css/main.64ca3b2a.css",
+    "static/js/main.2af5d5d7.js"
   ]
 }
