@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.64ca3b2a.css",
-    "main.js": "/portfolio/static/js/main.2af5d5d7.js",
+    "main.css": "/portfolio/static/css/main.f89497f7.css",
+    "main.js": "/portfolio/static/js/main.efc8d602.js",
     "static/media/Condo_blinds.png": "/portfolio/static/media/Condo_blinds.078efda144cefb55f918.png",
     "static/media/Boat-tour.png": "/portfolio/static/media/Boat-tour.dc71b6c27869c1db28d2.png",
     "static/media/michael-hall-website.png": "/portfolio/static/media/michael-hall-website.c4ab7e91ca120ab88b0d.png",
@@ -20,7 +20,7 @@
     "static/media/manrope-cyrillic-ext-wght-normal.woff2": "/portfolio/static/media/manrope-cyrillic-ext-wght-normal.591f40056ef048df521a.woff2"
   },
   "entrypoints": [
-    "static/css/main.64ca3b2a.css",
-    "static/js/main.2af5d5d7.js"
+    "static/css/main.f89497f7.css",
+    "static/js/main.efc8d602.js"
   ]
 }
